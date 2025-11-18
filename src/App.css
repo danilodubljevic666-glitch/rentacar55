@@ -1,0 +1,14 @@
+@import "tailwindcss";
+body{
+    background-color: rgb(31, 30, 30);
+}
+@keyframes fadeIn {
+  0% {
+    opacity: 0;
+    transform: translateY(1rem);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

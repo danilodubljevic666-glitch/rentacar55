@@ -1,7 +1,7 @@
 // ...existing code...
 export default function MapSection() {
   return (
-    <section className="bg-black/60 py-16 flex flex-col items-center">
+    <section className="bg-black/60 py-16 flex flex-col items-center" id="rezervacija">
       <h2 className="text-5xl font-bold text-yellow-500 mb-15">Naša Lokacija</h2>
 
       <iframe

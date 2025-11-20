@@ -2,7 +2,7 @@ import { Phone, Mail, MapPin, Clock } from "lucide-react";
 
 export default function Contact() {
   return (
-    <div className="bg-black/60 py-20 flex flex-col items-center px-4 ">
+    <div className="bg-black/60 py-20 flex flex-col items-center px-4 " id="contact">
       {/* Title */}
       <h1 className="text-5xl font-bold text-yellow-500 text-center">
         Kontaktirajte nas
@@ -76,6 +76,14 @@ export default function Contact() {
   >
     <Phone size={22} />
     <span className="text-xl font-semibold">068 555 555</span>
+  </a>
+   <a
+    href="tel:068555535"
+    aria-label="Pozovi 068 555 555"
+    className="flex items-center gap-2 text-black no-underline hover:underline focus:outline-none"
+  >
+    <Phone size={22} />
+    <span className="text-xl font-semibold">068 555 535</span>
   </a>
 </div>
       </div>

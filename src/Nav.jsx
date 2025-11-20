@@ -17,10 +17,10 @@ Rent a car <span className="text-yellow-500">55</span>
 {/* Desktop links */}
 <div className="hidden md:flex gap-8 items-center">
 <a href="#" className="hover:text-yellow-500 transition">Početna</a>
-<a href="#" className="hover:text-yellow-500 transition">Vozila</a>
-<a href="#" className="hover:text-yellow-500 transition">Kontakt</a>
-<button className="bg-yellow-500 text-black font-semibold rounded-xl px-6 py-2 hover:bg-yellow-400 transition">
-Rezerviši odmah
+<a href="#cars" className="hover:text-yellow-500 transition">Vozila</a>
+<a href="#contact" className="hover:text-yellow-500 transition">Kontakt</a>
+<button  className="bg-yellow-500 text-black font-semibold rounded-xl px-6 py-2 hover:bg-yellow-400 transition">
+<a href="#rezervacija">Rezerviši odmah</a>
 </button>
 </div>
 
@@ -38,9 +38,9 @@ onClick={() => setOpen(!open)}
 {open && (
 <div className="absolute top-full left-0 w-full bg-black flex flex-col items-start p-6 gap-4 md:hidden shadow-lg z-20">
 <a href="#" className="hover:text-yellow-500 transition text-lg">Početna</a>
-<a href="#" className="hover:text-yellow-500 transition text-lg">Vozila</a>
-<a href="#" className="hover:text-yellow-500 transition text-lg">Kontakt</a>
-<button className="bg-yellow-500 text-black font-semibold rounded-xl px-6 py-2 w-full hover:bg-yellow-400 transition">
+<a href="#cars" className="hover:text-yellow-500 transition text-lg">Vozila</a>
+<a href="#contact" className="hover:text-yellow-500 transition text-lg">Kontakt</a>
+<button href="#rezervacija" className="bg-yellow-500 text-black font-semibold rounded-xl px-6 py-2 w-full hover:bg-yellow-400 transition">
 Rezerviši odmah
 </button>
 </div>

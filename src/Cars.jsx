@@ -1,7 +1,10 @@
 // ...existing code...
 import React from "react";
-import citroen from "./imgs/citroenc3.jpg";
+import citroen from "./imgs/citroen c3 .jpg";
 import citroenc4 from "./imgs/citroenc4.jpg";
+import pezo from "./imgs/pezo.jpg";
+import reno from "./imgs/reno senik.jpg";
+import opel from "./imgs/opel corsa.jpg"; 
 function Cars(){
 const cars = [
   {
@@ -23,29 +26,29 @@ const cars = [
     description: "Vrhunski luksuz i udobnost za najzahtjevnije klijente"
   },
    {
-    name: "Mercedes-Benz S-Class",
-    price: 150,
-    img: "/imags/mercedes.jpg",
+    name: "Peugeot 308",
+    price: 29.99,
+    img: pezo,
     seats: 5,
-    gearbox: "Automatik",
+    gearbox: "Manuelni",
     fuel: "Benzin",
     description: "Vrhunski luksuz i udobnost za najzahtjevnije klijente"
   },
   {
-    name: "BMW 7 Series",
-    price: 145,
-    img: "/imags/bmw7.jpg",
+    name: "Renault Scenic",
+    price: 39.99,
+    img: reno,
     seats: 5,
     gearbox: "Automatik",
     fuel: "Dizel",
     description: "Savršena kombinacija elegancije i performansi"
   },
   {
-    name: "Audi A8",
-    price: 140,
-    img: "/imags/audiA8.jpg",
+    name: "Opel Corsa",
+    price: 24.99,
+    img: opel,
     seats: 5,
-    gearbox: "Automatik",
+    gearbox: "Manuelni",
     fuel: "Benzin",
     description: "Moderna tehnologija sa premium performansama"
   },
@@ -81,7 +84,7 @@ return(
 
     <>
         <div className="bg-black/60 w-full h-fit flex flex-col  items-center
-         justify-center mt-0">
+         justify-center mt-0 pt-10" id="cars">
                 <div className="flex flex-col items-center justify-center gap-3 text-center px-4 mt-10">
                     <h1 className="font-bold text-white text-6xl">Naša <span className="text-yellow-600">vozila</span></h1>
                     <p className="font-bold text-white text-2xl">Premium vozila za nezaboravno iskustvo vožnje</p>

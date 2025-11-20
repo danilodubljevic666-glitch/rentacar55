@@ -1,6 +1,7 @@
 // ...existing code...
 import React from "react";
 import citroen from "./imgs/citroenc3.jpg";
+import citroenc4 from "./imgs/citroenc4.jpg";
 function Cars(){
 const cars = [
   {
@@ -13,11 +14,11 @@ const cars = [
     description: "Vrhunski luksuz i udobnost za najzahtjevnije klijente"
   },
    {
-    name: "Mercedes-Benz S-Class",
-    price: 150,
-    img: "/imags/mercedes.jpg",
+    name: "Citroen C4",
+    price: 49.99,
+    img:citroenc4,
     seats: 5,
-    gearbox: "Automatik",
+    gearbox: "Manuelni",
     fuel: "Benzin",
     description: "Vrhunski luksuz i udobnost za najzahtjevnije klijente"
   },

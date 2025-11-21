@@ -5,6 +5,15 @@ import citroenc4 from "./imgs/citroenc4.jpg";
 import pezo from "./imgs/pezo.jpg";
 import reno from "./imgs/reno senik.jpg";
 import opel from "./imgs/opel corsa.jpg"; 
+import renoMegane from "./imgs/reno megan.jpg";
+import picasso from "./imgs/citroen picasso.jpg";
+import SeatToledo from "./imgs/Seat Toledo.jpg";
+import OpelCorsa from "./imgs/OpelCorsa.jpg";
+import RenaultScenicRed from "./imgs/RenaultScenicRed.jpg";
+import TouranGray from "./imgs/vw touran.jpg";
+import citroenwhite from "./imgs/citroen c3 white.jpg";
+import CMAX from "./imgs/CMAX.jpg";
+import peugeot308 from "./imgs/peugeot308darkgray.jpg";
 function Cars(){
 const cars = [
   {
@@ -53,32 +62,159 @@ const cars = [
     description: "Moderna tehnologija sa premium performansama"
   },
   {
-    name: "Range Rover",
-    price: 160,
-    img: "/imags/rangerover.jpg",
+    name: "Renault Megane",
+    price: 39.99,
+    img: renoMegane,
     seats: 7,
-    gearbox: "Automatik",
+    gearbox: "Manuelni",
     fuel: "Dizel",
     description: "Luksuzni SUV za sve terene i prilike lorem lorem lorem lorem lorem"
   },
    {
-    name: "Mercedes-Benz S-Class",
-    price: 150,
-    img: "/imags/mercedes.jpg",
+    name: "Citroen C4 Picasso",
+    price: 49.99,
+    img: picasso,
     seats: 5,
     gearbox: "Automatik",
     fuel: "Benzin",
     description: "Vrhunski luksuz i udobnost za najzahtjevnije klijente"
   },
    {
-    name: "Mercedes-Benz S-Class",
-    price: 150,
-    img: "/imags/mercedes.jpg",
+    name: "Seat Toledo",
+    price: 39.99,
+    img: SeatToledo,
+    seats: 5,
+    gearbox: "Manuelni",
+    fuel: "Benzin",
+    description: "Vrhunski luksuz i udobnost za najzahtjevnije klijente"
+  },
+  {
+    name: "Opel Corsa",
+    price: 29.99,
+    img: OpelCorsa,
+    seats: 5,
+    gearbox: "Manuelni",
+    fuel: "Benzin",
+    description: "Vrhunski luksuz i udobnost za najzahtjevnije klijente"
+  },
+  {
+    name: "Renault Scenic",
+    price: 39.99,
+    img: RenaultScenicRed,
+    seats: 5,
+    gearbox: "Manuelni",
+    fuel: "Benzin",
+    description: "Vrhunski luksuz i udobnost za najzahtjevnije klijente"
+  },
+  {
+    name: "Volkswagen Touran",
+    price: 29.99,
+    img: TouranGray,
+    seats: 5,
+    gearbox: "Manuelni",
+    fuel: "Benzin",
+    description: "Vrhunski luksuz i udobnost za najzahtjevnije klijente"
+  },
+  {
+    name: "Renault Megane",
+    price: 34.99,
+    img: renoMegane,
+    seats: 5,
+    gearbox: "Manuelni",
+    fuel: "Benzin",
+    description: "Vrhunski luksuz i udobnost za najzahtjevnije klijente"
+  },
+  {
+    name: "Citroen C3",
+    price: 39.99,
+    img: citroenwhite,
+    seats: 5,
+    gearbox: "Manuelni",
+    fuel: "Benzin",
+    description: "Vrhunski luksuz i udobnost za najzahtjevnije klijente"
+  },
+  {
+    name: "Ford C-Max",
+    price: 29.99,
+    img: CMAX,
+    seats: 5,
+    gearbox: "Manuelni",
+    fuel: "Benzin",
+    description: "Vrhunski luksuz i udobnost za najzahtjevnije klijente"
+  },
+  {
+    name: "Volkswagen Touran",
+    price: 34.99,
+    img: TouranGray,
     seats: 5,
     gearbox: "Automatik",
     fuel: "Benzin",
     description: "Vrhunski luksuz i udobnost za najzahtjevnije klijente"
   },
+  {
+    name: "Peugeot 308",
+    price: 29.99,
+    img: peugeot308,
+    seats: 5,
+    gearbox: "Manuelni",
+    fuel: "Benzin",
+    description: "Vrhunski luksuz i udobnost za najzahtjevnije klijente"
+  },
+  {
+    name: "Seat Toledo",
+    price: 39.99,
+    img: SeatToledo,
+    seats: 5,
+    gearbox: "Manuelni",
+    fuel: "Benzin",
+    description: "Vrhunski luksuz i udobnost za najzahtjevnije klijente"
+  },
+  {
+    name: "Seat Toledo",
+    price: 39.99,
+    img: SeatToledo,
+    seats: 5,
+    gearbox: "Manuelni",
+    fuel: "Benzin",
+    description: "Vrhunski luksuz i udobnost za najzahtjevnije klijente"
+  },
+  {
+    name: "Seat Toledo",
+    price: 39.99,
+    img: SeatToledo,
+    seats: 5,
+    gearbox: "Manuelni",
+    fuel: "Benzin",
+    description: "Vrhunski luksuz i udobnost za najzahtjevnije klijente"
+  },
+  {
+    name: "Seat Toledo",
+    price: 39.99,
+    img: SeatToledo,
+    seats: 5,
+    gearbox: "Manuelni",
+    fuel: "Benzin",
+    description: "Vrhunski luksuz i udobnost za najzahtjevnije klijente"
+  },
+  {
+    name: "Seat Toledo",
+    price: 39.99,
+    img: SeatToledo,
+    seats: 5,
+    gearbox: "Manuelni",
+    fuel: "Benzin",
+    description: "Vrhunski luksuz i udobnost za najzahtjevnije klijente"
+  },
+  {
+    name: "Seat Toledo",
+    price: 39.99,
+    img: SeatToledo,
+    seats: 5,
+    gearbox: "Manuelni",
+    fuel: "Benzin",
+    description: "Vrhunski luksuz i udobnost za najzahtjevnije klijente"
+  },
+  
 ];
 return(
 

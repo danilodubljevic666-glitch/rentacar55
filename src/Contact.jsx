@@ -21,7 +21,11 @@ export default function Contact() {
           </div>
           <div>
             <h2 className="text-xl font-semibold text-white">Telefon</h2>
-            <p className="text-yellow-500 text-lg">068 555 555</p>
+            <p className="text-yellow-500 text-lg">
+              <a href="tel:+38268555555" className="hover:underline">+382 68 555 555</a>
+              {" "} / {" "}
+              <a href="tel:+38268555535" className="hover:underline">+382 68 555 535</a>
+            </p>
             <p className="text-gray-400 text-sm">Pozovite nas bilo kada</p>
           </div>
         </div>
@@ -33,7 +37,9 @@ export default function Contact() {
           </div>
           <div>
             <h2 className="text-xl font-semibold text-white">Email</h2>
-            <p className="text-yellow-500 text-lg">info@rentacar55.com</p>
+            <p className="text-yellow-500 text-lg">
+              <a href="mailto:55rentacar55@gmail.com" className="hover:underline">55rentacar55@gmail.com</a>
+            </p>
             <p className="text-gray-400 text-sm">Pošaljite nam email</p>
           </div>
         </div>
@@ -68,24 +74,27 @@ export default function Contact() {
         <h2 className="text-4xl font-bold">Marko Vilotijević</h2>
         <p className="text-2xl">Vlasnik - Rent a car 55</p>
 
-        <div className="flex items-center justify-center gap-2 mt-4">
-  <a
-    href="tel:068555555"
-    aria-label="Pozovi 068 555 555"
-    className="flex items-center gap-2 text-black no-underline hover:underline focus:outline-none"
-  >
-    <Phone size={22} />
-    <span className="text-xl font-semibold">068 555 555</span>
-  </a>
-   <a
-    href="tel:068555535"
-    aria-label="Pozovi 068 555 555"
-    className="flex items-center gap-2 text-black no-underline hover:underline focus:outline-none"
-  >
-    <Phone size={22} />
-    <span className="text-xl font-semibold">068 555 535</span>
-  </a>
-</div>
+        <div className="flex items-center justify-center gap-4 mt-4">
+          <a
+            href="tel:+38268555555"
+            aria-label="Pozovi +382 68 555 555"
+            className="flex items-center gap-2 text-black no-underline hover:underline focus:outline-none"
+          >
+            <Phone size={22} />
+            <span className="text-xl font-semibold">068 555 555</span>
+          </a>
+
+          <a
+            href="tel:+38268555535"
+            aria-label="Pozovi +382 68 555 535"
+            className="flex items-center gap-2 text-black no-underline hover:underline focus:outline-none"
+          >
+            <Phone size={22} />
+            <span className="text-xl font-semibold">068 555 535</span>
+          </a>
+
+        
+        </div>
       </div>
       
     </div>

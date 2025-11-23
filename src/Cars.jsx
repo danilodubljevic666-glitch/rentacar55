@@ -32,7 +32,7 @@ function Cars(){
       img:citroen,
       seats: 5,
       gearbox: "Manuelni",
-      fuel: "Benzin",
+      fuel: "Dizel",
       description: "Vrhunski luksuz i udobnost za najzahtjevnije klijente"
     },
     {
@@ -41,7 +41,7 @@ function Cars(){
       img:citroenc4,
       seats: 5,
       gearbox: "Manuelni",
-      fuel: "Benzin",
+      fuel: "Dizel",
       description: "Vrhunski luksuz i udobnost za najzahtjevnije klijente"
     },
     {
@@ -50,7 +50,7 @@ function Cars(){
       img: pezo,
       seats: 5,
       gearbox: "Manuelni",
-      fuel: "Benzin",
+      fuel: "Dizel",
       description: "Vrhunski luksuz i udobnost za najzahtjevnije klijente"
     },
     {
@@ -68,7 +68,7 @@ function Cars(){
       img: opel,
       seats: 5,
       gearbox: "Manuelni",
-      fuel: "Benzin",
+      fuel: "Dizel",
       description: "Moderna tehnologija sa premium performansama"
     },
     {
@@ -86,7 +86,7 @@ function Cars(){
       img: picasso,
       seats: 5,
       gearbox: "Automatik",
-      fuel: "Benzin",
+      fuel: "Dizel",
       description: "Vrhunski luksuz i udobnost za najzahtjevnije klijente"
     },
     {
@@ -95,7 +95,7 @@ function Cars(){
       img: SeatToledo,
       seats: 5,
       gearbox: "Manuelni",
-      fuel: "Benzin",
+      fuel: "Dizel",
       description: "Vrhunski luksuz i udobnost za najzahtjevnije klijente"
     },
     {
@@ -104,7 +104,7 @@ function Cars(){
       img: OpelCorsa,
       seats: 5,
       gearbox: "Manuelni",
-      fuel: "Benzin",
+      fuel: "Dizel",
       description: "Vrhunski luksuz i udobnost za najzahtjevnije klijente"
     },
     {
@@ -113,7 +113,7 @@ function Cars(){
       img: RenaultScenicRed,
       seats: 5,
       gearbox: "Manuelni",
-      fuel: "Benzin",
+      fuel: "Dizel",
       description: "Vrhunski luksuz i udobnost za najzahtjevnije klijente"
     },
     {
@@ -122,7 +122,7 @@ function Cars(){
       img: TouranGray,
       seats: 5,
       gearbox: "Manuelni",
-      fuel: "Benzin",
+      fuel: "Dizel",
       description: "Vrhunski luksuz i udobnost za najzahtjevnije klijente"
     },
     {
@@ -131,7 +131,7 @@ function Cars(){
       img: renoMegane,
       seats: 5,
       gearbox: "Manuelni",
-      fuel: "Benzin",
+      fuel: "Dizel",
       description: "Vrhunski luksuz i udobnost za najzahtjevnije klijente"
     },
     {
@@ -140,7 +140,7 @@ function Cars(){
       img: citroenwhite,
       seats: 5,
       gearbox: "Manuelni",
-      fuel: "Benzin",
+      fuel: "Dizel",
       description: "Vrhunski luksuz i udobnost za najzahtjevnije klijente"
     },
     {
@@ -149,7 +149,7 @@ function Cars(){
       img: CMAX,
       seats: 5,
       gearbox: "Manuelni",
-      fuel: "Benzin",
+      fuel: "Dizel",
       description: "Vrhunski luksuz i udobnost za najzahtjevnije klijente"
     },
     {
@@ -158,7 +158,7 @@ function Cars(){
       img: TouranGray,
       seats: 5,
       gearbox: "Automatik",
-      fuel: "Benzin",
+      fuel: "Dizel",
       description: "Vrhunski luksuz i udobnost za najzahtjevnije klijente"
     },
     {
@@ -167,7 +167,7 @@ function Cars(){
       img: peugeot308,
       seats: 5,
       gearbox: "Manuelni",
-      fuel: "Benzin",
+      fuel: "Dizel",
       description: "Vrhunski luksuz i udobnost za najzahtjevnije klijente"
     },
     {
@@ -176,7 +176,7 @@ function Cars(){
       img: golf5,
       seats: 5,
       gearbox: "Manuelni",
-      fuel: "Benzin",
+      fuel: "Dizel",
       description: "Vrhunski luksuz i udobnost za najzahtjevnije klijente"
     },
     {
@@ -185,7 +185,7 @@ function Cars(){
       img: turanBijeli,
       seats: 5,
       gearbox: "Automatik",
-      fuel: "Benzin",
+      fuel: "Dizel",
       description: "Vrhunski luksuz i udobnost za najzahtjevnije klijente"
     },
     {
@@ -194,7 +194,7 @@ function Cars(){
       img: golf5sivi,
       seats: 5,
       gearbox: "Manuelni",
-      fuel: "Benzin",
+      fuel: "Dizel",
       description: "Vrhunski luksuz i udobnost za najzahtjevnije klijente"
     },
     {
@@ -203,7 +203,7 @@ function Cars(){
       img: seatIbiza,
       seats: 5,
       gearbox: "Manuelni",
-      fuel: "Benzin",
+      fuel: "Dizel",
       description: "Vrhunski luksuz i udobnost za najzahtjevnije klijente"
     },
     {
@@ -212,7 +212,7 @@ function Cars(){
       img: renomegansivi,
       seats: 5,
       gearbox: "Manuelni",
-      fuel: "Benzin",
+      fuel: "Dizel",
       description: "Vrhunski luksuz i udobnost za najzahtjevnije klijente"
     },
     {
@@ -221,7 +221,16 @@ function Cars(){
       img: citroenc4misboja,
       seats: 5,
       gearbox: "Manuelni",
-      fuel: "Benzin",
+      fuel: "Dizel  ",
+      description: "Vrhunski luksuz i udobnost za najzahtjevnije klijente"
+    },
+     {
+      name: "Citroen C4",
+      price: 49.99,
+      img:citroenc4,
+      seats: 5,
+      gearbox: "Manuelni",
+      fuel: "Dizel",
       description: "Vrhunski luksuz i udobnost za najzahtjevnije klijente"
     },
   ];
@@ -265,7 +274,7 @@ const getSortedCars = () => {
           <h1 className="font-bold text-white text-4xl sm:text-5xl md:text-6xl">
             Naša <span className="text-yellow-600">vozila</span>
           </h1>
-          <p className="font-bold text-white text-lg sm:text-2xl">Premium vozila za nezaboravno iskustvo vožnje</p>
+          <p className="font-bold text-white text-lg sm:text-2xl">Vozila za sigurno i kvalitetno iskustvo</p>
         </div>
 
         {/* Sort Dropdown */}

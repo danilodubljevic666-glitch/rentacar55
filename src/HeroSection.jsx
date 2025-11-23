@@ -1,6 +1,8 @@
 // ...existing code...
 import React, { useEffect, useRef, useState } from 'react';
 import heroImage from './imgs/pozadinaa.png';
+import logo from "./imgs/logo.jpg";
+
 
 function HeroSection() {
   const ref = useRef(null);
@@ -30,32 +32,34 @@ function HeroSection() {
     >
       {/* Content */}
       <div
+      
         ref={ref}
         className={`
-          relative z-10 text-left px-4 sm:px-6 lg:px-8 max-w-2xl
+          relative z-10 text-left pb-20 px-4 pb-10 sm:px-6 lg:px-8 max-w-2xl
           transition-all duration-1000 ease-out
           ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-6'}
         `}
       >
+        <img src={logo} className=' w-80 h-80'/>
         <h1 className="text-6xl sm:text-5xl md:text-6xl lg:text-7xl font-bold text-white mb-4 md:mb-6 leading-tight">
-          Vaš luksuzni
-          <span className="block text-yellow-400">prevoz</span>
+          Vaš sigurni i pouzdani
+          <span className="block text-yellow-400">partner na putu</span>
         </h1>
         <p className="text-lg sm:text-xl md:text-2xl text-gray-100 mb-6 md:mb-8">
-          Iskusite vrhunsku udobnost i stil sa našom premium flotom vozila. Savršen izbor za sve prilike.
+          Iskusite vrhunsku udobnost i stil sa našim vozilima. Savršen izbor za sve prilike.
         </p>
         <div className="flex gap-4 flex-wrap">
           <button
             className="bg-yellow-400 hover:bg-yellow-500 text-black font-semibold py-2 sm:py-3 px-6 sm:px-8 rounded-lg transition focus:outline-none focus:ring-2 focus:ring-yellow-300"
             aria-label="Pogledaj vozila"
           >
-            Pogledaj vozila
+            <a href="#cars">Pogledaj vozila</a>
           </button>
           <button
             className="border-2 border-yellow-400 text-yellow-400 hover:bg-yellow-400 hover:text-black font-semibold py-2 sm:py-3 px-6 sm:px-8 rounded-lg transition focus:outline-none focus:ring-2 focus:ring-yellow-300"
             aria-label="Kontaktiraj nas"
           >
-            Kontaktiraj nas
+            <a href="#contact">Kontaktiraj nas</a>
           </button>
         </div>
       </div>

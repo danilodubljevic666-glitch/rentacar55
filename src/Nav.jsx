@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { Menu, X } from "lucide-react";
+import logo from "./imgs/logo.jpg";
 
 
 export default function Navbar() {
